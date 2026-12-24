@@ -29,5 +29,5 @@ Two things to know:
 1. Never copy a domain list into either consumer. Import it.
 2. Blocking a domain happens here, in this repo, and nowhere else.
 3. A new verdict is a breaking change for consumers that branch on verdict strings. Adding `disposable` in v1.1.0 required a matching website change, shipped together.
-4. Both consumers pin a git tag. The tag only controls the offline fallback, not what is actually enforced in the app.
+4. Both consumers pin a git tag. The weekly sync releases every changed list as a new patch version with its tag, so moving a consumer to the current list is a pin change (`npm install "github:krnshrm/hs-block#vX.Y.Z"`). The tag only controls the offline fallback, not what is actually enforced in the app.
 5. If a third consumer appears, add it to this file.

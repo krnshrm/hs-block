@@ -1,6 +1,6 @@
 {
   "name": "hs-block",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Single source of truth for hubsell email domain rules: competitors, manual blocks and free providers.",
   "license": "UNLICENSED",
   "type": "module",
